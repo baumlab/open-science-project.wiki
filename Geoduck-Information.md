@@ -29,7 +29,9 @@ DOH regulates when Geoduck tracts are open based on safety for human consumption
 2001 - Geoduck EIS was updated  
 2008 -  Federal Habitat Conservation Plan completed  
   
-  
+## Interesting Facts
+Geoducks were fed to rescued otters after the Exxon Valdez oil spill  
+
 **References**  
   
 [WDFD Geoduck Clams](http://wdfw.wa.gov/fishing/shellfish/geoduck/)  
