@@ -16,8 +16,13 @@ Harvest is regulated by Washington Department of Natural Resources, through a bi
 Annual bids =~$22 million/year income to the state  
 This is a year-round fishery  
 Harvest areas are called "tracts"  
+**GEODUCK TRACTS:**  
+![Geoduck Tracts WA](https://github.com/baumlab/open-science-project/blob/master/figures/geoduck_tracts_WA.jpg)  
 All tracts located at -18 to -70 fsw from MLLW (limited in seagrass areas and in herring habitat during spawning season  
 DOH regulates when Geoduck tracts are open based on safety for human consumption (information on closures [here](https://fortress.wa.gov/doh/eh/maps/OSWPViewer/index.html))  
+**WATER QUALITY STATIONS:**  
+![Water Quality Stations WA](https://github.com/baumlab/open-science-project/blob/master/figures/marine_water_quality_stations_WA_2017Feb.jpg)  
+
   
 ## Geoduck commercial harvest timeline  
 1967 - Annual surveys of Geoduck densities start  
